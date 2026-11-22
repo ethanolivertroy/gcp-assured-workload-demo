@@ -1,5 +1,7 @@
 # GCP Assured Workloads Demo
 
+> **Project moved.** The Terraform configuration and local setup and validation scripts moved to [Open Control Tools](https://github.com/ethanolivertroy/open-ctrl-tools) under `gcp-assured-workload-demo/`. The demo GCP resources and Cloud Build trigger have been torn down; this archive retains `cloudbuild.yaml` and `.github/CODEOWNERS`.
+
 Infrastructure as Code for deploying workloads inside a Google Cloud [Assured Workloads](https://cloud.google.com/assured-workloads) environment. Uses Terraform and Cloud Build with FedRAMP High controls.
 
 ## Prerequisites
